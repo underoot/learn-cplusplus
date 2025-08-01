@@ -1,0 +1,1 @@
+- Use `std::boolalpha` to print `true` and `false` for `bool` type instead of `1` and `0`. `std::noboolalpha` turns it back.

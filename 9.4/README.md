@@ -1,0 +1,2 @@
+- Alongside with testing happy paths we should test sad paths.
+- **sentinel value** is a special value in the context of function or algorithm.

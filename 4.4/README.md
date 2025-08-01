@@ -1,0 +1,1 @@
+Prefer shorthand types without `int` suffix and `signed` prefix.

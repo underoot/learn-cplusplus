@@ -1,0 +1,1 @@
+- In C, structs only have data members, in C++ they also have member functions.

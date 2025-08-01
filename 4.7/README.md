@@ -1,0 +1,2 @@
+- `std::setprecision(n)` — sets the number of decimal digits for output.
+- Favour double instead of float unless storage is premium.

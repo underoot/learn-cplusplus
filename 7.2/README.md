@@ -1,0 +1,1 @@
+Namespace alias example: `namespace FooGoo = Foo:Goo`

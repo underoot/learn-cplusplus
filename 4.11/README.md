@@ -1,0 +1,4 @@
+- `std::cin.get(ch)` doesn't ignore whitespace symbols.
+- If you doing optimization and store integer in `char` type you should explicitly specify that it's `signed char` or `unsigned char` otherwise it will implementation specific.
+- To support Unicode symbols C++ introduced `std::char16_t` and `std::char32_t` symbols, which are equivalents of `std::uint_least16_t` and `std::uint_least32_t`.
+- `wchar_t` better to avoid unless you use Windows API.

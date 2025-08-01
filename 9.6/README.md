@@ -1,0 +1,3 @@
+- `assert` is runtime check, which can be disable by defining `NDEBUG`.
+- `static_assert` is compile-time check.
+- Favor `static_assert` over `assert` whenever possible.

@@ -1,0 +1,2 @@
+- Integer types are all `int` related types like `short`, `int`, `long`, `long long`.
+- "Integral" means "like integral". For example, `bool` or `char` stored in memory as integer value.

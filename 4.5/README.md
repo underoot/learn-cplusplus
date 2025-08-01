@@ -1,0 +1,1 @@
+Unless you necessary need unsigned integers — use [signed one](https://youtu.be/_nrly6PH6NU?si=GCAd5uSafzkrKIzg&t=587). Unsigned integers are good for a bit manipulation or when well-defined wrapping behaviour is good for logic (like encryption algorithms).

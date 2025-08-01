@@ -1,0 +1,5 @@
+- Before passing value to function, C++ is trying to do different trivial conversions:
+  - lvalue to rvalue conversions
+  - Qualification conversions (from non-const to const)
+  - Convert from non-ref to reference (for example, you pass double to function and it can be automatically converted to double&)
+- If during conversions compiler will find two or more possible functions to call it will result to ambiguous call.

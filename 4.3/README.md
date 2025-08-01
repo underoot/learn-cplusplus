@@ -1,0 +1,1 @@
+CPU might be optimized to work faster with 32-bit integers rather then 8-bit char of 16-bit short.

@@ -1,0 +1,1 @@
+- `std::streamsize` is number of characters transferred in an I/O operation. So can be used to clear all next values in `std::cit` buffer: `std::numeric_limits<std::streamsize>::max();`

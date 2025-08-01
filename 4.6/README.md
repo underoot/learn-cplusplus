@@ -1,0 +1,3 @@
+Use fixed-width integer (like `std::int32_t`) if you need a range guarantee.
+
+There are downsides for fixed-width integer. They can be not defined on some architectures. Secondly, they might be slower then larger integer types on some architecture. Because of that, C++ also defines `fast` and `least` integer types: for example, `std::int_least_16` or `std::int_fast_16`. The `fast` type might be larger, but the downside of that it might spend more memory for storing integer. Intentional wrap might works differently based on architecture. So, better to avoid usage of them.

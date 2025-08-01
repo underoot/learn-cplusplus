@@ -1,0 +1,1 @@
+- Bjarne Stroustroup was inspired by Simula to create user-defined types. `Class` name at least is borrowed from it.

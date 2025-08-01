@@ -1,0 +1,1 @@
+- During debugging better to use `std::cerr`, because unlike `std::cout` it's unbuffered.

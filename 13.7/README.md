@@ -1,0 +1,2 @@
+- Dot operator `.` is called _member selection operator_.
+- Arrow operator `->` is called _member selection from pointer operator_.

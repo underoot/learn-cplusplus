@@ -1,0 +1,1 @@
+- `void` is incomplete type. **Incomplete types** are types, which declared, but not yet defined and the compiler doesn't know how to allocate memory for that type.

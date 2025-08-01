@@ -1,0 +1,2 @@
+- Prefer `std::string_view` over `std::string` for read-only strings, especially as arguments to functions to avoid copying of strings.
+- `constexpr std::string_view` is preferred way to initialize string view.

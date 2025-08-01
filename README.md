@@ -1,0 +1,1 @@
+# Journal of my progress in [Learn C++](https://www.learncpp.com/) course.

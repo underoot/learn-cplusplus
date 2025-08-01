@@ -1,0 +1,1 @@
+When `std::string_view` views string, that already destroyed, it called **dangling** view.

@@ -1,0 +1,1 @@
+- The members of class are private by default.

@@ -1,0 +1,1 @@
+- Member functions that doesn't modify and not supposed to modify data must be specified as const member function.

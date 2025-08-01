@@ -1,0 +1,1 @@
+- Favor scoped enumeration over unscoped.

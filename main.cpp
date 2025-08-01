@@ -1,7 +1,9 @@
 #include <iostream>
 
 int main() {
-  std::cout << "Hello, world!";
+  [[maybe_unused]] int a;
+  int x { a = 5 };
 
+  std::cout << x;
   return 0;
 }

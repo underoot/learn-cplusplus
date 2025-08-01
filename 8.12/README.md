@@ -1,0 +1,3 @@
+- `std::exit(code)` to quit the program normally.
+- `std::atexit(func)` to specify function, which will be invoked during quit.
+- `std::exit(code)` will produce error for multhi-thread programs because will try to clean some static variables, which could be used by other part of the program. For multhi-thread programs there are `std::quick_exit(code)` and `std::at_quick_exit(func)`.

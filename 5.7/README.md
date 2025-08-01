@@ -1,0 +1,5 @@
+- Input manipulator `std::ws` tells input to ignore leading whitespaces.
+- We shouldn't pass `std::string` by value, because copying is expensive.
+- `s` suffix allows to initialize `std::string` instead of C-style string. For example, `"Alex"s`.
+- You, for sure, can import `std::literals` to use `s` suffix, but authors of tutorial recommend to use `std::string_literals` to narrow the scope of literals, which will be exposed.
+- `"Hello"s` will resolve to `std::string { "Hello", 5 }`

@@ -1,0 +1,1 @@
+inline double pi([[maybe_unused]] int a) { return 3.14; }
